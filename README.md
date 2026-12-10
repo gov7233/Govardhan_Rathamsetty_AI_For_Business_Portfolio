@@ -3,7 +3,7 @@ Applied AI for Business Learning Portfolio – Hands-On Projects
 Applied AI Solutions for Business and Technology<br>
 Govardhan Rathamsetty<br>
 Reflection section<br>
-AI Statement
+AI Statement<br>
 Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
 Project 2 Chapter 3: Classification<br>
